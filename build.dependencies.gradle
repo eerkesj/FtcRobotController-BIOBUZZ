@@ -1,6 +1,9 @@
 repositories {
     mavenCentral()
     google() // Needed for androidx
+    // Pedro Pathing publishes AutoTune's extra libraries here (the Quickstart
+    // adds this repo). The pathing library itself also resolves from Maven Central.
+    maven { url 'https://repo.dairy.foundation/releases/' }
 }
 
 dependencies {
@@ -13,5 +16,11 @@ dependencies {
     implementation 'org.firstinspires.ftc:FtcCommon:12.0.0'
     implementation 'org.firstinspires.ftc:Vision:12.0.0'
     implementation 'androidx.appcompat:appcompat:1.2.0'
+
+    // Pedro Pathing 3, same versions as the current Quickstart
+    // (https://github.com/Pedro-Pathing/Quickstart). revhub is the FTC follower,
+    // Pinpoint localizer, and mecanum drive. tuning is the on-robot AutoTune tool.
+    implementation 'com.pedropathing:revhub:3.0.2'
+    implementation 'com.pedropathing:tuning:1.0.3'
 }
 
